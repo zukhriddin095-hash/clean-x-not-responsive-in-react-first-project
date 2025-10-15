@@ -1,0 +1,26 @@
+.header {
+	padding: 12px 0;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+.header-navbar {
+	display: flex;
+	align-items: center;
+	gap: 40px;
+}
+.header-btn {
+	display: flex;
+	align-items: center;
+	gap: 24px;
+}
+.header a {
+	padding: 2px;
+	font-family: Roboto;
+	font-weight: 400;
+	font-style: Regular;
+	font-size: 18px;
+	line-height: 30.01px;
+	letter-spacing: 0%;
+	color: #211f54;
+}

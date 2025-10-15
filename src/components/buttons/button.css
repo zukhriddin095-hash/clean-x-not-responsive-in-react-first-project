@@ -1,0 +1,35 @@
+.btn {
+	font-family: Roboto;
+	font-weight: 400;
+	font-style: Regular;
+	font-size: 16px;
+	line-height: 18px;
+	letter-spacing: 0%;
+	text-align: center;
+	border: none;
+	border-radius: 10px;
+	cursor: pointer;
+	transition: all 0.2s;
+}
+.primary {
+	background: #0075ff;
+	color: white;
+}
+.white {
+	box-shadow: 1px 2px 3px 4px #b9b9b9;
+	background: transparent;
+	color: #211f54;
+}
+.btn-medium:hover {
+	background: #0056b3;
+	color: white;
+}
+.btn-small:hover {
+	background: #0056b3;
+}
+.btn-small {
+	padding: 15px 24px;
+}
+.btn-medium {
+	padding: 26px 38px;
+}

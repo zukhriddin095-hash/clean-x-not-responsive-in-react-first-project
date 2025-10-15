@@ -1,0 +1,109 @@
+.contact-us {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 60px;
+}
+
+.contact-form {
+	max-width: 673px;
+	height: 600px;
+	background: #fff;
+	padding: 30px;
+	border-radius: 12px;
+	margin: 50px auto;
+	box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.form-row {
+	display: flex;
+	gap: 32px;
+	margin-bottom: 32px;
+}
+
+input,
+textarea {
+	flex: 1;
+	padding: 10px 12px;
+	font-size: 15px;
+	border: 1px solid #ccc;
+	border-radius: 8px;
+	outline: none;
+	transition: border-color 0.2s;
+}
+
+input:focus,
+textarea:focus {
+	border-color: #007bff;
+}
+
+textarea {
+	margin-bottom: 32px;
+	width: 100%;
+	height: 100px;
+	resize: none;
+}
+.contact-title {
+	max-width: 487px;
+	display: flex;
+	flex-direction: column;
+	gap: 30px;
+}
+.contact-title h1 {
+	font-family: Roboto;
+	font-weight: 700;
+	font-style: Bold;
+	font-size: 48px;
+	line-height: 57.98px;
+	letter-spacing: 0%;
+}
+.contact-title p {
+	font-family: Roboto;
+	font-weight: 400;
+	font-style: Regular;
+	font-size: 21px;
+	line-height: 30.01px;
+	letter-spacing: 0%;
+	color: #6e7191;
+}
+.contact-call {
+	display: flex;
+	align-items: center;
+	justify-content: start;
+	gap: 7px;
+}
+.contact-call h5 {
+	margin-bottom: 4px;
+	font-family: Roboto;
+	font-weight: 400;
+	font-style: Regular;
+	font-size: 16px;
+	line-height: 18px;
+	letter-spacing: 1.6px;
+	text-transform: uppercase;
+	color: #6e7191;
+}
+.contact-call h3 {
+	font-family: Roboto;
+	font-weight: 700;
+	font-style: Bold;
+	font-size: 28px;
+	line-height: 36.01px;
+	letter-spacing: 0%;
+	color: #211f54;
+}
+
+.span-contact {
+	width: 100%;
+	background: #dcddeb;
+	height: 1.5px;
+}
+.contact-title h5 {
+	font-family: Roboto;
+	font-weight: 700;
+	font-style: Bold;
+	font-size: 28px;
+	line-height: 36.01px;
+	letter-spacing: 0%;
+	color: #211f54;
+}
